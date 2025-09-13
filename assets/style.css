@@ -1,0 +1,175 @@
+/* Simple styles for demo */
+* {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+}
+
+body {
+    margin: 0;
+    background: #f6f8fa;
+    color: #222
+}
+
+a {
+    color: #1a73e8;
+    text-decoration: none
+}
+
+.header,
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background: #fff;
+    border-bottom: 1px solid #ddd
+}
+
+.brand {
+    font-weight: 700;
+    font-size: 18px
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1100px;
+    margin: 0 auto
+}
+
+.sidebar {
+    width: 220px
+}
+
+.products {
+    flex: 1
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #e6e9ee;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center
+}
+
+.card img {
+    max-width: 100%;
+    height: 140px;
+    object-fit: contain
+}
+
+.no-img {
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fafafa;
+    color: #888
+}
+
+.price {
+    font-weight: 700;
+    margin: 8px 0
+}
+
+.add-form {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center
+}
+
+.add-form input[type=number] {
+    width: 60px;
+    padding: 6px
+}
+
+.add-form button {
+    padding: 8px 12px;
+    border: 0;
+    background: #1a73e8;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer
+}
+
+.auth {
+    max-width: 380px;
+    margin: 60px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #eee
+}
+
+.auth label {
+    display: block;
+    margin-top: 8px
+}
+
+.auth input,
+.auth textarea,
+.admin-form input,
+.admin-form textarea,
+.admin-form select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 6px;
+    border: 1px solid #ddd;
+    border-radius: 6px
+}
+
+.errors {
+    background: #ffecec;
+    padding: 10px;
+    border: 1px solid #ffbcbc;
+    border-radius: 6px;
+    color: #900;
+    margin-bottom: 12px
+}
+
+.success {
+    background: #e6ffed;
+    padding: 10px;
+    border: 1px solid #bff0c6;
+    border-radius: 6px;
+    color: #064
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse
+}
+
+.cart-table th,
+.cart-table td {
+    padding: 8px;
+    border-bottom: 1px solid #eee
+}
+
+.cart-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px
+}
+
+.thumb {
+    max-width: 60px
+}
+
+.footer {
+    text-align: center;
+    padding: 14px;
+    color: #666;
+    border-top: 1px solid #eee;
+    margin-top: 30px
+}
